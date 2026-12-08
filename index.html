@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>White Hearts Club</title>
+<meta name="claude:search" content="Home page for White Hearts Club: children's song channels in Arabic and English and four books by I.H. Eid. Visitors browse a shelf of book covers linking to Amazon, open the two YouTube channels and social accounts, and find a contact email. Calm, elegant white page with a serif title, fine rules and channel art and logos for both channels, a dark contact band, like a small independent publisher's catalogue.">
+<meta name="description" content="White Hearts Club: children's songs in Arabic and English, and books by I.H. Eid. قلوب بيضاء و Always Ask Club.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,600&family=Inter:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE calm and elegant: an author and two children's channels under one roof
+   IDEA the catalogue of a small independent publisher, with its imprints
+   PICTURE the four real book covers standing on one long shelf, full width
+   COLOUR white ground, near-black ink, warm grey rules, one coral accent taken from the kindness cover
+   TYPE Literata for titles, Inter for text, Noto Naskh Arabic for Arabic
+   LAYOUT title across the top, shelf beneath; channels as two ruled columns; dark contact band. Phone: title, 2x2 shelf, stacked channels */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#131217);--ink:light-dark(#1c1b22,#f1efe9);--soft:light-dark(#5d5b66,#b3b0ba);--rule:light-dark(#e4e1dc,#2c2a33);--accent:light-dark(#d9503b,#f07a63);--band:light-dark(#1c1b22,#0b0a0e);--bandink:#f1efe9}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+[lang=ar]{font-family:"Noto Naskh Arabic",serif}
+h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.go{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-top:6px}
+.go:hover{color:var(--accent)}
+.go:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{padding:18px max(5vw,16px);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 28px}
+.mark{display:flex;align-items:center;gap:10px;font-family:Literata,Georgia,serif;font-weight:600;font-size:20px;text-decoration:none}
+.mark img{width:32px;height:32px;border-radius:50%}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 24px;font-weight:500;font-size:15px}
+.top nav a{text-decoration:none;color:var(--soft);padding:10px 0}
+.top nav a:hover{color:var(--ink)}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#" aria-label="White Hearts Club home">
+      <img src="channels/mark.jpg" alt="" width="32" height="32">
+      White Hearts Club
+    </a>
+    <nav aria-label="Sections">
+      <a href="#books">Books</a>
+      <a href="#channels">Channels</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.intro{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px clamp(24px,5vw,80px);align-items:end;padding-bottom:clamp(28px,4vw,48px)}
+.intro h1{font-size:clamp(40px,5.4vw,68px)}
+.intro .ar{font-size:clamp(24px,2.6vw,32px);margin:14px 0 0;color:var(--soft)}
+.intro p.lead{margin:0;color:var(--soft);font-size:17px;max-width:42ch}
+.shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,3vw,44px)}
+.bk{display:flex;flex-direction:column}
+.bk .cv{display:block;aspect-ratio:2/3;position:relative}
+.bk img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 14px 14px rgba(20,18,30,.22));transition:transform .25s}
+.bk .cv:hover img{transform:translateY(-6px)}
+.ledge{grid-column:1/-1;height:10px;margin-top:-1px;border-top:2px solid var(--ink);background:linear-gradient(var(--rule),transparent)}
+.cap{padding-top:18px;display:flex;flex-direction:column;gap:6px}
+.cap .who{font-size:14px;color:var(--accent);font-weight:600}
+.cap h3{font-size:clamp(20px,1.8vw,24px)}
+.cap p{margin:0;color:var(--soft);font-size:15px;line-height:1.45}
+.cap .go{align-self:flex-start;font-size:15px;margin-top:4px}
+.caps{display:contents}
+@media(max-width:760px){.intro{grid-template-columns:minmax(0,1fr)}.shelf{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:0}.ledge{display:none}.bk .cv{border-bottom:2px solid var(--ink)}.cap{padding-bottom:36px}
+.shelf>:nth-child(1){order:1}.shelf>:nth-child(2){order:2}.shelf>:nth-child(6){order:3}.shelf>:nth-child(7){order:4}.shelf>:nth-child(3){order:5}.shelf>:nth-child(4){order:6}.shelf>:nth-child(8){order:7}.shelf>:nth-child(9){order:8}}
+</style>
+<section class="band" id="books" aria-labelledby="t">
+  <div class="wrap">
+    <div class="intro">
+      <div>
+        <h1 id="t">White Hearts Club</h1>
+        <p class="ar" lang="ar" dir="rtl">قلوب بيضاء</p>
+      </div>
+      <p class="lead">Children's songs in Arabic and English, and books by I.H. Eid for children, teens and the grown-ups who raise them.</p>
+    </div>
+    <div class="shelf">
+      <article class="bk">
+        <a class="cv" href="https://www.amazon.com/dp/B0HP9ZKZJS" aria-label="Glow Out and Play! on Amazon"><img src="covers/glow-out-and-play.jpg" alt="Cover of Glow Out and Play! by I.H. Eid" width="600" height="600"></a>
+      </article>
+      <article class="bk">
+        <a class="cv" href="https://www.amazon.com/dp/B0H4HZBPCW" aria-label="Her Father's Eyes on Amazon"><img src="covers/her-fathers-eyes.jpg" alt="Cover of Her Father's Eyes by I.H. Eid" width="563" height="900"></a>
+      </article>
+      <article class="bk">
+        <a class="cv" href="https://www.amazon.com/dp/B0HN2HCL1G" aria-label="Live by Or on Amazon"><img src="covers/live-by-or.jpg" alt="Cover of Live by Or by I.H. Eid" width="600" height="899"></a>
+      </article>
+      <article class="bk">
+        <a class="cv" href="https://www.amazon.com/dp/B0HNJYG7MS" aria-label="What Kindness Can Do on Amazon"><img src="covers/what-kindness-can-do.jpg" alt="Cover of What Kindness Can Do by I.H. Eid" width="600" height="900"></a>
+      </article>
+      <div class="ledge" aria-hidden="true"></div>
+      <div class="cap">
+        <span class="who">For children</span>
+        <h3>Glow Out and Play!</h3>
+        <p>Five adventures with Sam and Boplay, all about getting outside to play.</p>
+        <a class="go" href="https://www.amazon.com/dp/B0HP9ZKZJS">View on Amazon <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="cap">
+        <span class="who">For teens and young adults</span>
+        <h3>Her Father's Eyes</h3>
+        <p>You don't choose your family. Until you do.</p>
+        <a class="go" href="https://www.amazon.com/dp/B0H4HZBPCW">View on Amazon <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="cap">
+        <span class="who">For grown-ups</span>
+        <h3>Live by Or</h3>
+        <p>How having more than one plan turns failure into your next step.</p>
+        <a class="go" href="https://www.amazon.com/dp/B0HN2HCL1G">View on Amazon <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="cap">
+        <span class="who">For the whole family</span>
+        <h3>What Kindness Can Do</h3>
+        <p>30 small acts that change hearts, days, and lives.</p>
+        <a class="go" href="https://www.amazon.com/dp/B0HNJYG7MS">View on Amazon <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.channels{border-top:1px solid var(--rule)}
+.channels h2{font-size:clamp(32px,3.6vw,44px);margin-bottom:clamp(24px,3vw,40px)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ch{padding-block:8px;display:flex;flex-direction:column;gap:14px}
+.ch+.ch{border-inline-start:1px solid var(--rule);padding-inline-start:clamp(24px,4vw,64px)}
+.ch:first-child{padding-inline-end:clamp(24px,4vw,64px)}
+.ch .who{font-size:14px;color:var(--accent);font-weight:600}
+.ban{display:block;border-radius:14px;overflow:hidden;margin-bottom:8px}
+.ban img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:transform .4s}
+.ban:hover img{transform:scale(1.03)}
+.id{display:flex;align-items:center;gap:16px}
+.av{flex:none;width:64px;height:64px;border-radius:50%;box-shadow:0 0 0 1px var(--rule)}
+.id>div{display:flex;flex-direction:column;gap:6px}
+.ch h3{font-size:clamp(30px,3.4vw,42px)}
+.ch h3[lang=ar]{font-family:"Noto Naskh Arabic",serif;font-weight:600;line-height:1.3;letter-spacing:0}
+.ch .alt{color:var(--soft);margin:0;font-size:15px}
+.ch p{margin:0;max-width:44ch}
+.ch .links{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:6px}
+@media(max-width:760px){.pair{grid-template-columns:minmax(0,1fr)}.ch+.ch{border-inline-start:0;border-top:1px solid var(--rule);padding:32px 0 0;margin-top:32px}.ch:first-child{padding-inline-end:0}}
+</style>
+<section class="band channels" id="channels">
+  <div class="wrap">
+    <h2>Our channels</h2>
+    <div class="pair">
+      <article class="ch">
+        <a class="ban" href="https://www.youtube.com/channel/UCljW5FbL83W9CbbzMNMiaSA" aria-label="قلوب بيضاء on YouTube"><img src="channels/white-hearts-banner.jpg" alt="Channel art for قلوب بيضاء White Hearts Kids: a glowing white heart with a golden crescent and lantern in a starry night sky" width="1200" height="675" loading="lazy"></a>
+        <div class="id">
+          <img class="av" src="channels/white-hearts-logo.jpg" alt="قلوب بيضاء logo" width="64" height="64" loading="lazy">
+          <div>
+            <span class="who">In Arabic</span>
+            <h3 lang="ar" dir="rtl">قلوب بيضاء</h3>
+            <p class="alt">White Hearts Kids</p>
+          </div>
+        </div>
+        <p lang="ar" dir="rtl">أغانٍ وأناشيد للأطفال باللغة العربية، عن ديننا وأيامنا وأخلاقنا الجميلة.</p>
+        <div class="links">
+          <a class="go" href="https://www.youtube.com/channel/UCljW5FbL83W9CbbzMNMiaSA">YouTube <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="ch">
+        <a class="ban" href="https://www.youtube.com/@AlwaysAskClub" aria-label="Always Ask Club on YouTube"><img src="channels/always-ask-banner.jpg" alt="Channel art for Always Ask Club: a smiling cloud under a big yellow question mark, with the line Big questions. Fun answers! New stories every Tuesday" width="1200" height="675" loading="lazy"></a>
+        <div class="id">
+          <img class="av" src="channels/always-ask-logo.jpg" alt="Always Ask Club logo" width="64" height="64" loading="lazy">
+          <div>
+            <span class="who">In English, for ages 6 to 9</span>
+            <h3>Always Ask Club</h3>
+            <p class="alt">Big questions. Fun answers! New stories every Tuesday.</p>
+          </div>
+        </div>
+        <p>Songs and stories that celebrate questions, starring Sam and friends from the picture book Glow Out and Play!</p>
+        <div class="links">
+          <a class="go" href="https://www.youtube.com/@AlwaysAskClub">YouTube <span aria-hidden="true">→</span></a>
+          <a class="go" href="https://www.instagram.com/alwaysaskclub">Instagram <span aria-hidden="true">→</span></a>
+          <a class="go" href="https://www.facebook.com/profile.php?id=61596391289558">Facebook <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--band);color:var(--bandink)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end}
+.contact h2{font-size:clamp(32px,3.6vw,44px)}
+.contact p{margin:10px 0 0;color:#bdb9c4}
+.contact .mail{font-family:Literata,Georgia,serif;font-size:clamp(22px,2.6vw,32px);text-decoration:none;border-bottom:1px solid #f07a63;overflow-wrap:anywhere;padding-bottom:4px}
+.contact .mail:hover{color:#f07a63}
+.foot{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;border-top:1px solid #3a3842;padding-top:20px;margin-top:clamp(28px,4vw,56px);font-size:14px;color:#9e9aa8}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Write to us</h2>
+      <p>For collaborations, schools and families. <span lang="ar" dir="rtl">يسعدنا تواصلكم.</span></p>
+    </div>
+    <a class="mail" href="mailto:hello@whiteheartsclub.com">hello@whiteheartsclub.com</a>
+    <div class="foot">
+      <span>© <span id="y">2026</span> White Hearts Club</span>
+      <span>Books by I.H. Eid</span>
+    </div>
+  </div>
+</section>
+
+<script>
+{
+  const y = document.getElementById('y');
+  if (y) y.textContent = String(new Date().getFullYear());
+}
+</script>
+</body>
+</html>
